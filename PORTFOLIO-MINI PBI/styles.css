@@ -1,0 +1,272 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Ubuntu', sans-serif;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  padding-top: 100px;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 12%;
+}
+
+.p-home {
+  display: flex;
+  justify-content: center;
+  justify-self: center;
+  text-align: center;
+  padding-top: 1%;
+}
+
+.nav-bar {
+  position: fixed;
+  z-index: 9999;
+  display: flex;
+  background-color: rgb(201, 217, 212);
+  align-items: center;
+  top: 0;
+  width: 100%;
+  height: 90px;
+  justify-content: space-between;
+  border-radius: 0 0 20px 20px;
+}
+
+.profile-pic {
+  margin-left: 100px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.profile-pic img {
+  width: 54px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-pic h2 {
+  margin: 0;
+}
+
+h2 {
+  text-align: center;
+  font-size: 16px;
+  font-family: 'Ubuntu', sans-serif;
+  opacity: 90%;
+}
+
+nav ul {
+  margin-right: 180px;
+  list-style-type: none;
+  display: flex;
+  gap: 60px;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  opacity: 90%;
+}
+
+.nav-block {
+  display: flex;
+  position: fixed;
+  flex-direction: column;
+  justify-content: center;
+  top: 50%;
+  transform: translateY(-50%); /*geser elemen setengah tinggi*/
+  z-index: 1000;
+  background-color: rgb(201, 217, 212);
+  width: 58px;
+  height: 160px;
+  border-radius: 0 22px 22px 0;
+  gap: 10px;
+}
+
+nav img {
+  width: 38px;
+  border-radius: 50%;
+  margin-left: 8px;
+  opacity: 90%;
+}
+
+section {
+  scroll-margin-top: 30px;
+  padding-top: 110px;
+}
+
+.introduction {
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: 'Ubuntu', sans-serif;
+  text-align: right;
+}
+
+.profile {
+  display: flex;
+  width: 400px;
+  height: 400px;
+  justify-content: right;
+}
+
+.profile img {
+  border-radius: 4%;
+}
+
+.profile img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 92px;
+}
+
+#projects {
+  padding-top: 0;
+  scroll-margin-top: 80px;
+  padding-bottom: 100px;
+  margin-top: 80px;
+}
+
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto auto auto;
+  gap: 10%;
+  margin-left: 10%;
+  margin-right: 10%;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.project-container h3 {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 30px 0 0 0;
+  letter-spacing: 2px;
+  opacity: 90%;
+}
+
+.project-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 250px;
+
+  opacity: 0; /*buat animasi cardnya*/
+  transform: translateY(30px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.project-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-card img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  object-position: center;
+}
+
+.capt-project {
+  position: absolute;
+  background-color:rgb(201, 217, 212);
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 15px;
+  text-align: left;
+  border-radius: 0 0 15px 15px;
+  cursor: pointer;
+  height: 30px;
+}
+
+.capt-project h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+h4 a {
+  text-decoration: none;
+  color: black;
+}
+
+h4 a:hover {
+  font-style: italic;
+}
+
+.capt-project p {
+  font-size: 14px;
+  margin-top: 0;
+  font-style: italic;
+}
+
+.project-card:nth-child(2) {
+}
+
+.project-card:nth-child(3) {
+}
+
+.project-card:nth-child(4) {
+  grid-column: 1 / -1;
+  max-width: 400px;
+  justify-self: center;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 32px;
+  color: black;
+  background-color: rgb(201, 217, 212);
+  text-align: center;
+  font-weight: bold;
+  margin-top: 50px;
+  padding-top: 14px;
+  padding-bottom: 10px;
+}
+
+.footer-upper {
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: normal;
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+}
+
+.footer-upper-2 img {
+  width: 2.5rem;
+  margin-top: 18px;
+}
+
+.footer-lower {
+  border-top: 1px solid black;
+  font-size: 0.7rem;
+}
